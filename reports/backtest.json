@@ -1,58 +1,58 @@
 [
   {
-    "symbol": "EMBASSY",
+    "symbol": "GRASIM",
     "model": "confluence",
-    "n_signals": 108,
-    "n_target_hit": 8,
-    "n_stop_hit": 40,
-    "n_timeout": 60,
-    "n_profitable": 54,
-    "hit_rate": 0.074,
-    "profit_rate": 0.5,
-    "avg_days_to_target": 5.62,
-    "avg_r_multiple": 0.081,
+    "n_signals": 106,
+    "n_target_hit": 12,
+    "n_stop_hit": 49,
+    "n_timeout": 45,
+    "n_profitable": 48,
+    "hit_rate": 0.113,
+    "profit_rate": 0.453,
+    "avg_days_to_target": 6.92,
+    "avg_r_multiple": 0.026,
     "last_signals_outcomes": [
       {
-        "signal_date": "2026-11-13",
-        "trigger": 423.61,
-        "target": 444.63,
-        "stop": 414.6,
+        "signal_date": "2026-11-16",
+        "trigger": 3084.4,
+        "target": 3336.85,
+        "stop": 2976.21,
+        "outcome": "timeout",
+        "days": 10,
+        "r_multiple": 0.64
+      },
+      {
+        "signal_date": "2026-11-19",
+        "trigger": 3111.1,
+        "target": 3354.32,
+        "stop": 3006.86,
+        "outcome": "timeout",
+        "days": 10,
+        "r_multiple": -0.82
+      },
+      {
+        "signal_date": "2026-11-25",
+        "trigger": 3162.0,
+        "target": 3406.0,
+        "stop": 3057.43,
         "outcome": "stop",
-        "days": 7,
+        "days": 6,
         "r_multiple": -1.0
       },
       {
-        "signal_date": "2026-11-17",
-        "trigger": 420.56,
-        "target": 441.41,
-        "stop": 411.62,
+        "signal_date": "2026-12-11",
+        "trigger": 3156.3,
+        "target": 3416.27,
+        "stop": 3044.88,
         "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.23
+        "days": 3,
+        "r_multiple": 0.02
       },
       {
-        "signal_date": "2026-12-08",
-        "trigger": 424.08,
-        "target": 443.36,
-        "stop": 415.82,
-        "outcome": "timeout",
-        "days": 4,
-        "r_multiple": 0.7
-      },
-      {
-        "signal_date": "2026-12-10",
-        "trigger": 426.67,
-        "target": 446.88,
-        "stop": 418.01,
-        "outcome": "timeout",
-        "days": 2,
-        "r_multiple": 0.37
-      },
-      {
-        "signal_date": "2026-12-14",
-        "trigger": 429.87,
-        "target": 450.62,
-        "stop": 420.98,
+        "signal_date": "2026-12-16",
+        "trigger": 3158.0,
+        "target": 3401.19,
+        "stop": 3053.78,
         "outcome": "timeout",
         "days": 0,
         "r_multiple": 0.0
@@ -233,66 +233,6 @@
         "trigger": 243.98,
         "target": 269.04,
         "stop": 233.24,
-        "outcome": "timeout",
-        "days": 0,
-        "r_multiple": 0.0
-      }
-    ]
-  },
-  {
-    "symbol": "NEULANDLAB",
-    "model": "confluence",
-    "n_signals": 91,
-    "n_target_hit": 18,
-    "n_stop_hit": 35,
-    "n_timeout": 38,
-    "n_profitable": 47,
-    "hit_rate": 0.198,
-    "profit_rate": 0.516,
-    "avg_days_to_target": 4.17,
-    "avg_r_multiple": 0.267,
-    "last_signals_outcomes": [
-      {
-        "signal_date": "2026-08-12",
-        "trigger": 22510.0,
-        "target": 25483.01,
-        "stop": 21235.85,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.81
-      },
-      {
-        "signal_date": "2026-11-09",
-        "trigger": 20322.0,
-        "target": 23105.39,
-        "stop": 19129.12,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.54
-      },
-      {
-        "signal_date": "2026-11-17",
-        "trigger": 21445.0,
-        "target": 24226.24,
-        "stop": 20253.04,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.06
-      },
-      {
-        "signal_date": "2026-11-25",
-        "trigger": 20968.0,
-        "target": 23465.57,
-        "stop": 19897.61,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.61
-      },
-      {
-        "signal_date": "2026-12-16",
-        "trigger": 23165.0,
-        "target": 25539.19,
-        "stop": 22147.49,
         "outcome": "timeout",
         "days": 0,
         "r_multiple": 0.0
