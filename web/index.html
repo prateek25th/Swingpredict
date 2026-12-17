@@ -69,15 +69,15 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
     <h1>NSE Swing Picks &mdash; Today</h1>
     <div class="muted">
       Multi-cap universe (500 stocks) &middot;
-      5 fresh signal(s) &middot;
-      Generated 2026-12-17 01:31 IST
+      24 fresh signal(s) &middot;
+      Generated 2026-12-17 22:20 IST
     </div>
   </div>
   <div class="muted">Click any symbol for chart + reasoning, or click <em>Reason</em> for inline details</div>
 </header>
 
 
-<h2>Large Cap <span class="sub">&middot; top 1 by historical hit-rate</span></h2>
+<h2>Large Cap <span class="sub">&middot; top 5 by historical hit-rate</span></h2>
 
 <div class="card"><table>
   <thead>
@@ -92,71 +92,83 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
   </thead>
   <tbody>
           <tr>
-            <td><strong><a href="stock.html?symbol=GRASIM&amp;model=confluence&amp;date=2026-12-16">GRASIM</a></strong></td>
+            <td><strong><a href="stock.html?symbol=SBILIFE&amp;model=trend_momentum&amp;date=2026-12-17">SBILIFE</a></strong></td>
+            <td>trend_momentum</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1812.50</td>
+            <td>&#8377;1812.50</td>
+            <td>&#8377;1935.73</td>
+            <td>&#8377;1750.89</td>
+            <td>2.00</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">54%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">0%</td>
+            <td class="ok">Medium</td>
+            <td>13</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-SBILIFE-trend_momentum-2026-12-17" onclick="toggleReason('SBILIFE-trend_momentum-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-SBILIFE-trend_momentum-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; trend_momentum signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Price (Rs.1812.50) is above its 50-day EMA (Rs.1780.83) - structural uptrend intact.</li><li>50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.</li><li>RSI(14) is at 52.9, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.</li><li>MACD histogram has turned up for two bars - momentum is rotating from down to up.</li><li>Today's volume (11.2L) is at or above the 20-day average (9.7L) - participation confirms the signal.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#trend_momentum">full trend_momentum model description</a>
+                or click the <a href="stock.html?symbol=SBILIFE&amp;model=trend_momentum&amp;date=2026-12-17">SBILIFE chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=POWERINDIA&amp;model=confluence&amp;date=2026-12-17">POWERINDIA</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;3158.00</td>
-            <td>&#8377;3158.00</td>
-            <td>&#8377;3401.19</td>
-            <td>&#8377;3053.78</td>
+            <td title="Today's close as of 2026-12-17">&#8377;32020.00</td>
+            <td>&#8377;32020.00</td>
+            <td>&#8377;35928.13</td>
+            <td>&#8377;30345.09</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">52%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">25%</td>
+            <td class="ok">Medium</td>
+            <td>101</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-POWERINDIA-confluence-2026-12-17" onclick="toggleReason('POWERINDIA-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-POWERINDIA-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.32020.00) > 50-EMA (Rs.30716.43) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.31278.75) but not yet at the upper band (Rs.33114.64) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (1.6L vs. 1.2L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=POWERINDIA&amp;model=confluence&amp;date=2026-12-17">POWERINDIA chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=CGPOWER&amp;model=confluence&amp;date=2026-12-17">CGPOWER</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;814.00</td>
+            <td>&#8377;814.00</td>
+            <td>&#8377;893.38</td>
+            <td>&#8377;779.98</td>
             <td>2.33</td>
             <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">45%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">11%</td>
-            <td class="weak">Low</td>
-            <td>106</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-GRASIM-confluence-2026-12-16" onclick="toggleReason('GRASIM-confluence-2026-12-16')">Reason</button></td>
-          </tr>
-          <tr class="reason-row" id="reason-GRASIM-confluence-2026-12-16">
-            <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.3158.00) > 50-EMA (Rs.3099.66) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (19.07) > Signal (18.21) and RSI (54.8) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.3123.60) but not yet at the upper band (Rs.3226.25) - room to run.</li></ul>
-              <div class="muted" style="margin-top:8px">
-                See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=GRASIM&amp;model=confluence&amp;date=2026-12-16">GRASIM chart</a>
-                for context.
-              </div>
-            </td>
-          </tr>
-        </tbody>
-</table></div>
-
-
-<h2>Mid Cap <span class="sub">&middot; top 2 by historical hit-rate</span></h2>
-
-<div class="card"><table>
-  <thead>
-    <tr>
-      <th>Symbol</th><th>Model</th><th>CMP</th>
-      <th>Trigger</th><th>Target</th><th>Stop</th>
-      <th>R:R</th><th title="Profit probability">Profit Prob.</th>
-      <th title="Strict target-tagging hit-rate">Hit-rate</th>
-      <th>Confidence</th><th>n</th>
-      <th>Signal date</th><th>Why?</th>
-    </tr>
-  </thead>
-  <tbody>
-          <tr>
-            <td><strong><a href="stock.html?symbol=LICI&amp;model=confluence&amp;date=2026-12-16">LICI</a></strong></td>
-            <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;414.40</td>
-            <td>&#8377;414.40</td>
-            <td>&#8377;441.01</td>
-            <td>&#8377;403.00</td>
-            <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">39%</td>
             <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">17%</td>
             <td class="weak">Low</td>
-            <td>59</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-LICI-confluence-2026-12-16" onclick="toggleReason('LICI-confluence-2026-12-16')">Reason</button></td>
+            <td>101</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-CGPOWER-confluence-2026-12-17" onclick="toggleReason('CGPOWER-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-LICI-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-CGPOWER-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.414.40) > 50-EMA (Rs.404.68) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (3.35) > Signal (2.98) and RSI (58.8) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.408.38) but not yet at the upper band (Rs.416.14) - room to run.</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-5.64) > Signal (-6.41) and RSI (52.5) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.802.22) but not yet at the upper band (Rs.831.54) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (69.0L vs. 30.1L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=LICI&amp;model=confluence&amp;date=2026-12-16">LICI chart</a>
+                or click the <a href="stock.html?symbol=CGPOWER&amp;model=confluence&amp;date=2026-12-17">CGPOWER chart</a>
                 for context.
               </div>
             </td>
@@ -164,27 +176,55 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=SWIGGY&amp;model=confluence&amp;date=2026-12-16">SWIGGY</a></strong></td>
+            <td><strong><a href="stock.html?symbol=HDFCLIFE&amp;model=confluence&amp;date=2026-12-17">HDFCLIFE</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;215.40</td>
-            <td>&#8377;215.40</td>
-            <td>&#8377;255.94</td>
-            <td>&#8377;198.03</td>
+            <td title="Today's close as of 2026-12-17">&#8377;604.00</td>
+            <td>&#8377;604.00</td>
+            <td>&#8377;656.93</td>
+            <td>&#8377;581.32</td>
             <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">29%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">0%</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">42%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">15%</td>
             <td class="weak">Low</td>
-            <td>24</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-SWIGGY-confluence-2026-12-16" onclick="toggleReason('SWIGGY-confluence-2026-12-16')">Reason</button></td>
+            <td>78</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-HDFCLIFE-confluence-2026-12-17" onclick="toggleReason('HDFCLIFE-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-SWIGGY-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-HDFCLIFE-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.215.40) > 50-EMA (Rs.203.82) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (3.31) > Signal (-2.04) and RSI (61.6) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.188.08) but not yet at the upper band (Rs.216.36) - room to run.</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.604.00) > 50-EMA (Rs.573.02) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (10.18) > Signal (9.15) and RSI (59.4) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.589.95) but not yet at the upper band (Rs.613.62) - room to run.</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=SWIGGY&amp;model=confluence&amp;date=2026-12-16">SWIGGY chart</a>
+                or click the <a href="stock.html?symbol=HDFCLIFE&amp;model=confluence&amp;date=2026-12-17">HDFCLIFE chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ZYDUSLIFE&amp;model=breakout_volume&amp;date=2026-12-17">ZYDUSLIFE</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1333.50</td>
+            <td>&#8377;1333.50</td>
+            <td>&#8377;1440.41</td>
+            <td>&#8377;1280.04</td>
+            <td>2.00</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">37%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">10%</td>
+            <td class="weak">Low</td>
+            <td>19</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ZYDUSLIFE-breakout_volume-2026-12-17" onclick="toggleReason('ZYDUSLIFE-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ZYDUSLIFE-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.1333.50) broke above the prior 20-day Donchian high (Rs.1274.30) - fresh momentum.</li><li>Volume on the breakout is 3.9x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1200.78) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=ZYDUSLIFE&amp;model=breakout_volume&amp;date=2026-12-17">ZYDUSLIFE chart</a>
                 for context.
               </div>
             </td>
@@ -193,7 +233,7 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
 </table></div>
 
 
-<h2>Small Cap <span class="sub">&middot; top 2 by historical hit-rate</span></h2>
+<h2>Mid Cap <span class="sub">&middot; top 5 by historical hit-rate</span></h2>
 
 <div class="card"><table>
   <thead>
@@ -208,27 +248,27 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
   </thead>
   <tbody>
           <tr>
-            <td><strong><a href="stock.html?symbol=BELRISE&amp;model=confluence&amp;date=2026-12-16">BELRISE</a></strong></td>
+            <td><strong><a href="stock.html?symbol=MANKIND&amp;model=confluence&amp;date=2026-12-17">MANKIND</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;243.98</td>
-            <td>&#8377;243.98</td>
-            <td>&#8377;269.04</td>
-            <td>&#8377;233.24</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2810.70</td>
+            <td>&#8377;2810.70</td>
+            <td>&#8377;3010.54</td>
+            <td>&#8377;2725.06</td>
             <td>2.33</td>
             <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">54%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">9%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">22%</td>
             <td class="ok">Medium</td>
-            <td>35</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-BELRISE-confluence-2026-12-16" onclick="toggleReason('BELRISE-confluence-2026-12-16')">Reason</button></td>
+            <td>50</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-MANKIND-confluence-2026-12-17" onclick="toggleReason('MANKIND-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-BELRISE-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-MANKIND-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.243.98) > 50-EMA (Rs.233.13) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.239.60) but not yet at the upper band (Rs.246.89) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (56.5L vs. 28.9L).</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.2810.70) > 50-EMA (Rs.2622.00) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.2732.97) but not yet at the upper band (Rs.2848.78) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (6.2L vs. 4.2L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=BELRISE&amp;model=confluence&amp;date=2026-12-16">BELRISE chart</a>
+                or click the <a href="stock.html?symbol=MANKIND&amp;model=confluence&amp;date=2026-12-17">MANKIND chart</a>
                 for context.
               </div>
             </td>
@@ -236,27 +276,267 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=PARADEEP&amp;model=confluence&amp;date=2026-12-16">PARADEEP</a></strong></td>
+            <td><strong><a href="stock.html?symbol=KPRMILL&amp;model=confluence&amp;date=2026-12-17">KPRMILL</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;154.11</td>
-            <td>&#8377;154.11</td>
-            <td>&#8377;174.99</td>
-            <td>&#8377;145.16</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1258.20</td>
+            <td>&#8377;1258.20</td>
+            <td>&#8377;1397.29</td>
+            <td>&#8377;1198.59</td>
             <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">41%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">20%</td>
-            <td class="weak">Low</td>
-            <td>76</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-PARADEEP-confluence-2026-12-16" onclick="toggleReason('PARADEEP-confluence-2026-12-16')">Reason</button></td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">52%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">21%</td>
+            <td class="ok">Medium</td>
+            <td>89</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-KPRMILL-confluence-2026-12-17" onclick="toggleReason('KPRMILL-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-PARADEEP-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-KPRMILL-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.154.11) > 50-EMA (Rs.142.45) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (1.55) > Signal (-0.03) and RSI (66.4) > 50.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (102.7L vs. 51.2L).</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.1258.20) > 50-EMA (Rs.1177.31) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (25.17) > Signal (25.13) and RSI (66.2) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.1218.51) but not yet at the upper band (Rs.1265.39) - room to run.</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=PARADEEP&amp;model=confluence&amp;date=2026-12-16">PARADEEP chart</a>
+                or click the <a href="stock.html?symbol=KPRMILL&amp;model=confluence&amp;date=2026-12-17">KPRMILL chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=APARINDS&amp;model=confluence&amp;date=2026-12-17">APARINDS</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;15492.00</td>
+            <td>&#8377;15492.00</td>
+            <td>&#8377;17686.70</td>
+            <td>&#8377;14551.42</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">50%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">20%</td>
+            <td class="weak">Low</td>
+            <td>103</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-APARINDS-confluence-2026-12-17" onclick="toggleReason('APARINDS-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-APARINDS-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-3.16) > Signal (-66.84) and RSI (54.6) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.14869.50) but not yet at the upper band (Rs.16065.13) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (4.8L vs. 1.7L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=APARINDS&amp;model=confluence&amp;date=2026-12-17">APARINDS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=MOTILALOFS&amp;model=confluence&amp;date=2026-12-17">MOTILALOFS</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1286.70</td>
+            <td>&#8377;1286.70</td>
+            <td>&#8377;1449.08</td>
+            <td>&#8377;1217.11</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">47%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">15%</td>
+            <td class="weak">Low</td>
+            <td>95</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-MOTILALOFS-confluence-2026-12-17" onclick="toggleReason('MOTILALOFS-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-MOTILALOFS-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.1286.70) > 50-EMA (Rs.1162.28) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.1246.75) but not yet at the upper band (Rs.1314.56) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (28.1L vs. 14.3L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=MOTILALOFS&amp;model=confluence&amp;date=2026-12-17">MOTILALOFS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=SCHAEFFLER&amp;model=confluence&amp;date=2026-12-17">SCHAEFFLER</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;3728.70</td>
+            <td>&#8377;3728.70</td>
+            <td>&#8377;4074.83</td>
+            <td>&#8377;3580.36</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">47%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">20%</td>
+            <td class="weak">Low</td>
+            <td>81</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-SCHAEFFLER-confluence-2026-12-17" onclick="toggleReason('SCHAEFFLER-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-SCHAEFFLER-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.3728.70) > 50-EMA (Rs.3707.38) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (22.11) > Signal (18.32) and RSI (53.5) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.3693.39) but not yet at the upper band (Rs.3834.14) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=SCHAEFFLER&amp;model=confluence&amp;date=2026-12-17">SCHAEFFLER chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        </tbody>
+</table></div>
+
+
+<h2>Small Cap <span class="sub">&middot; top 5 by historical hit-rate</span></h2>
+
+<div class="card"><table>
+  <thead>
+    <tr>
+      <th>Symbol</th><th>Model</th><th>CMP</th>
+      <th>Trigger</th><th>Target</th><th>Stop</th>
+      <th>R:R</th><th title="Profit probability">Profit Prob.</th>
+      <th title="Strict target-tagging hit-rate">Hit-rate</th>
+      <th>Confidence</th><th>n</th>
+      <th>Signal date</th><th>Why?</th>
+    </tr>
+  </thead>
+  <tbody>
+          <tr>
+            <td><strong><a href="stock.html?symbol=KIRLOSBROS&amp;model=breakout_volume&amp;date=2026-12-17">KIRLOSBROS</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1706.70</td>
+            <td>&#8377;1706.70</td>
+            <td>&#8377;1874.16</td>
+            <td>&#8377;1622.97</td>
+            <td>2.00</td>
+            <td class="good" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">69%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">38%</td>
+            <td class="good">High</td>
+            <td>26</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-KIRLOSBROS-breakout_volume-2026-12-17" onclick="toggleReason('KIRLOSBROS-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-KIRLOSBROS-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.1706.70) broke above the prior 20-day Donchian high (Rs.1668.00) - fresh momentum.</li><li>Volume on the breakout is 4.3x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1643.38) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=KIRLOSBROS&amp;model=breakout_volume&amp;date=2026-12-17">KIRLOSBROS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ATHERENERG&amp;model=breakout_volume&amp;date=2026-12-17">ATHERENERG</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2175.00</td>
+            <td>&#8377;2175.00</td>
+            <td>&#8377;2389.33</td>
+            <td>&#8377;2067.83</td>
+            <td>2.00</td>
+            <td class="good" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">62%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">25%</td>
+            <td class="good">High</td>
+            <td>8</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ATHERENERG-breakout_volume-2026-12-17" onclick="toggleReason('ATHERENERG-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ATHERENERG-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.2175.00) broke above the prior 20-day Donchian high (Rs.2092.00) - fresh momentum.</li><li>Volume on the breakout is 2.3x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1835.37) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=ATHERENERG&amp;model=breakout_volume&amp;date=2026-12-17">ATHERENERG chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ATHERENERG&amp;model=confluence&amp;date=2026-12-17">ATHERENERG</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2175.00</td>
+            <td>&#8377;2175.00</td>
+            <td>&#8377;2425.06</td>
+            <td>&#8377;2067.83</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">58%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">22%</td>
+            <td class="ok">Medium</td>
+            <td>36</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ATHERENERG-confluence-2026-12-17" onclick="toggleReason('ATHERENERG-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ATHERENERG-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.2175.00) > 50-EMA (Rs.1835.37) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (79.10) > Signal (74.96) and RSI (72.3) > 50.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (38.1L vs. 16.8L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=ATHERENERG&amp;model=confluence&amp;date=2026-12-17">ATHERENERG chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=HONASA&amp;model=confluence&amp;date=2026-12-17">HONASA</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;558.85</td>
+            <td>&#8377;558.85</td>
+            <td>&#8377;629.44</td>
+            <td>&#8377;528.59</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">56%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">13%</td>
+            <td class="ok">Medium</td>
+            <td>45</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-HONASA-confluence-2026-12-17" onclick="toggleReason('HONASA-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-HONASA-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.558.85) > 50-EMA (Rs.505.97) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.536.13) but not yet at the upper band (Rs.559.70) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (199.4L vs. 22.0L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=HONASA&amp;model=confluence&amp;date=2026-12-17">HONASA chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=BLS&amp;model=breakout_volume&amp;date=2026-12-17">BLS</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;280.50</td>
+            <td>&#8377;280.50</td>
+            <td>&#8377;313.11</td>
+            <td>&#8377;264.20</td>
+            <td>2.00</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">45%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">14%</td>
+            <td class="weak">Low</td>
+            <td>29</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-BLS-breakout_volume-2026-12-17" onclick="toggleReason('BLS-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-BLS-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.280.50) broke above the prior 20-day Donchian high (Rs.258.90) - fresh momentum.</li><li>Volume on the breakout is 9.2x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.230.45) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=BLS&amp;model=breakout_volume&amp;date=2026-12-17">BLS chart</a>
                 for context.
               </div>
             </td>
@@ -281,27 +561,139 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
   </thead>
   <tbody>
           <tr>
-            <td><strong><a href="stock.html?symbol=BELRISE&amp;model=confluence&amp;date=2026-12-16">BELRISE</a></strong></td>
+            <td><strong><a href="stock.html?symbol=KIRLOSBROS&amp;model=breakout_volume&amp;date=2026-12-17">KIRLOSBROS</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1706.70</td>
+            <td>&#8377;1706.70</td>
+            <td>&#8377;1874.16</td>
+            <td>&#8377;1622.97</td>
+            <td>2.00</td>
+            <td class="good" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">69%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">38%</td>
+            <td class="good">High</td>
+            <td>26</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-KIRLOSBROS-breakout_volume-2026-12-17" onclick="toggleReason('KIRLOSBROS-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-KIRLOSBROS-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.1706.70) broke above the prior 20-day Donchian high (Rs.1668.00) - fresh momentum.</li><li>Volume on the breakout is 4.3x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1643.38) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=KIRLOSBROS&amp;model=breakout_volume&amp;date=2026-12-17">KIRLOSBROS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ATHERENERG&amp;model=breakout_volume&amp;date=2026-12-17">ATHERENERG</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2175.00</td>
+            <td>&#8377;2175.00</td>
+            <td>&#8377;2389.33</td>
+            <td>&#8377;2067.83</td>
+            <td>2.00</td>
+            <td class="good" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">62%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">25%</td>
+            <td class="good">High</td>
+            <td>8</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ATHERENERG-breakout_volume-2026-12-17" onclick="toggleReason('ATHERENERG-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ATHERENERG-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.2175.00) broke above the prior 20-day Donchian high (Rs.2092.00) - fresh momentum.</li><li>Volume on the breakout is 2.3x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1835.37) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=ATHERENERG&amp;model=breakout_volume&amp;date=2026-12-17">ATHERENERG chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ATHERENERG&amp;model=confluence&amp;date=2026-12-17">ATHERENERG</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;243.98</td>
-            <td>&#8377;243.98</td>
-            <td>&#8377;269.04</td>
-            <td>&#8377;233.24</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2175.00</td>
+            <td>&#8377;2175.00</td>
+            <td>&#8377;2425.06</td>
+            <td>&#8377;2067.83</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">58%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">22%</td>
+            <td class="ok">Medium</td>
+            <td>36</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ATHERENERG-confluence-2026-12-17" onclick="toggleReason('ATHERENERG-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ATHERENERG-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.2175.00) > 50-EMA (Rs.1835.37) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (79.10) > Signal (74.96) and RSI (72.3) > 50.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (38.1L vs. 16.8L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=ATHERENERG&amp;model=confluence&amp;date=2026-12-17">ATHERENERG chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=HONASA&amp;model=confluence&amp;date=2026-12-17">HONASA</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;558.85</td>
+            <td>&#8377;558.85</td>
+            <td>&#8377;629.44</td>
+            <td>&#8377;528.59</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">56%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">13%</td>
+            <td class="ok">Medium</td>
+            <td>45</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-HONASA-confluence-2026-12-17" onclick="toggleReason('HONASA-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-HONASA-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.558.85) > 50-EMA (Rs.505.97) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.536.13) but not yet at the upper band (Rs.559.70) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (199.4L vs. 22.0L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=HONASA&amp;model=confluence&amp;date=2026-12-17">HONASA chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=MANKIND&amp;model=confluence&amp;date=2026-12-17">MANKIND</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;2810.70</td>
+            <td>&#8377;2810.70</td>
+            <td>&#8377;3010.54</td>
+            <td>&#8377;2725.06</td>
             <td>2.33</td>
             <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">54%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">9%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">22%</td>
             <td class="ok">Medium</td>
-            <td>35</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-BELRISE-confluence-2026-12-16" onclick="toggleReason('BELRISE-confluence-2026-12-16')">Reason</button></td>
+            <td>50</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-MANKIND-confluence-2026-12-17" onclick="toggleReason('MANKIND-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-BELRISE-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-MANKIND-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.243.98) > 50-EMA (Rs.233.13) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.239.60) but not yet at the upper band (Rs.246.89) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (56.5L vs. 28.9L).</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.2810.70) > 50-EMA (Rs.2622.00) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.2732.97) but not yet at the upper band (Rs.2848.78) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (6.2L vs. 4.2L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=BELRISE&amp;model=confluence&amp;date=2026-12-16">BELRISE chart</a>
+                or click the <a href="stock.html?symbol=MANKIND&amp;model=confluence&amp;date=2026-12-17">MANKIND chart</a>
                 for context.
               </div>
             </td>
@@ -309,27 +701,27 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=GRASIM&amp;model=confluence&amp;date=2026-12-16">GRASIM</a></strong></td>
-            <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;3158.00</td>
-            <td>&#8377;3158.00</td>
-            <td>&#8377;3401.19</td>
-            <td>&#8377;3053.78</td>
-            <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">45%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">11%</td>
-            <td class="weak">Low</td>
-            <td>106</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-GRASIM-confluence-2026-12-16" onclick="toggleReason('GRASIM-confluence-2026-12-16')">Reason</button></td>
+            <td><strong><a href="stock.html?symbol=SBILIFE&amp;model=trend_momentum&amp;date=2026-12-17">SBILIFE</a></strong></td>
+            <td>trend_momentum</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1812.50</td>
+            <td>&#8377;1812.50</td>
+            <td>&#8377;1935.73</td>
+            <td>&#8377;1750.89</td>
+            <td>2.00</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">54%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">0%</td>
+            <td class="ok">Medium</td>
+            <td>13</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-SBILIFE-trend_momentum-2026-12-17" onclick="toggleReason('SBILIFE-trend_momentum-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-GRASIM-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-SBILIFE-trend_momentum-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.3158.00) > 50-EMA (Rs.3099.66) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (19.07) > Signal (18.21) and RSI (54.8) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.3123.60) but not yet at the upper band (Rs.3226.25) - room to run.</li></ul>
+              <strong>Why this stock was picked &mdash; trend_momentum signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Price (Rs.1812.50) is above its 50-day EMA (Rs.1780.83) - structural uptrend intact.</li><li>50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.</li><li>RSI(14) is at 52.9, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.</li><li>MACD histogram has turned up for two bars - momentum is rotating from down to up.</li><li>Today's volume (11.2L) is at or above the 20-day average (9.7L) - participation confirms the signal.</li></ul>
               <div class="muted" style="margin-top:8px">
-                See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=GRASIM&amp;model=confluence&amp;date=2026-12-16">GRASIM chart</a>
+                See the <a href="models.html#trend_momentum">full trend_momentum model description</a>
+                or click the <a href="stock.html?symbol=SBILIFE&amp;model=trend_momentum&amp;date=2026-12-17">SBILIFE chart</a>
                 for context.
               </div>
             </td>
@@ -337,27 +729,83 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=PARADEEP&amp;model=confluence&amp;date=2026-12-16">PARADEEP</a></strong></td>
+            <td><strong><a href="stock.html?symbol=POWERINDIA&amp;model=confluence&amp;date=2026-12-17">POWERINDIA</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;154.11</td>
-            <td>&#8377;154.11</td>
-            <td>&#8377;174.99</td>
-            <td>&#8377;145.16</td>
+            <td title="Today's close as of 2026-12-17">&#8377;32020.00</td>
+            <td>&#8377;32020.00</td>
+            <td>&#8377;35928.13</td>
+            <td>&#8377;30345.09</td>
             <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">41%</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">52%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">25%</td>
+            <td class="ok">Medium</td>
+            <td>101</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-POWERINDIA-confluence-2026-12-17" onclick="toggleReason('POWERINDIA-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-POWERINDIA-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.32020.00) > 50-EMA (Rs.30716.43) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.31278.75) but not yet at the upper band (Rs.33114.64) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (1.6L vs. 1.2L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=POWERINDIA&amp;model=confluence&amp;date=2026-12-17">POWERINDIA chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=KPRMILL&amp;model=confluence&amp;date=2026-12-17">KPRMILL</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1258.20</td>
+            <td>&#8377;1258.20</td>
+            <td>&#8377;1397.29</td>
+            <td>&#8377;1198.59</td>
+            <td>2.33</td>
+            <td class="ok" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">52%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">21%</td>
+            <td class="ok">Medium</td>
+            <td>89</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-KPRMILL-confluence-2026-12-17" onclick="toggleReason('KPRMILL-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-KPRMILL-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.1258.20) > 50-EMA (Rs.1177.31) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (25.17) > Signal (25.13) and RSI (66.2) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.1218.51) but not yet at the upper band (Rs.1265.39) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=KPRMILL&amp;model=confluence&amp;date=2026-12-17">KPRMILL chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=APARINDS&amp;model=confluence&amp;date=2026-12-17">APARINDS</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;15492.00</td>
+            <td>&#8377;15492.00</td>
+            <td>&#8377;17686.70</td>
+            <td>&#8377;14551.42</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">50%</td>
             <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">20%</td>
             <td class="weak">Low</td>
-            <td>76</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-PARADEEP-confluence-2026-12-16" onclick="toggleReason('PARADEEP-confluence-2026-12-16')">Reason</button></td>
+            <td>103</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-APARINDS-confluence-2026-12-17" onclick="toggleReason('APARINDS-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-PARADEEP-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-APARINDS-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.154.11) > 50-EMA (Rs.142.45) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (1.55) > Signal (-0.03) and RSI (66.4) > 50.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (102.7L vs. 51.2L).</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-3.16) > Signal (-66.84) and RSI (54.6) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.14869.50) but not yet at the upper band (Rs.16065.13) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (4.8L vs. 1.7L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=PARADEEP&amp;model=confluence&amp;date=2026-12-16">PARADEEP chart</a>
+                or click the <a href="stock.html?symbol=APARINDS&amp;model=confluence&amp;date=2026-12-17">APARINDS chart</a>
                 for context.
               </div>
             </td>
@@ -365,27 +813,139 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=LICI&amp;model=confluence&amp;date=2026-12-16">LICI</a></strong></td>
+            <td><strong><a href="stock.html?symbol=MOTILALOFS&amp;model=confluence&amp;date=2026-12-17">MOTILALOFS</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;414.40</td>
-            <td>&#8377;414.40</td>
-            <td>&#8377;441.01</td>
-            <td>&#8377;403.00</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1286.70</td>
+            <td>&#8377;1286.70</td>
+            <td>&#8377;1449.08</td>
+            <td>&#8377;1217.11</td>
             <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">39%</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">47%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">15%</td>
+            <td class="weak">Low</td>
+            <td>95</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-MOTILALOFS-confluence-2026-12-17" onclick="toggleReason('MOTILALOFS-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-MOTILALOFS-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.1286.70) > 50-EMA (Rs.1162.28) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.1246.75) but not yet at the upper band (Rs.1314.56) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (28.1L vs. 14.3L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=MOTILALOFS&amp;model=confluence&amp;date=2026-12-17">MOTILALOFS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=SCHAEFFLER&amp;model=confluence&amp;date=2026-12-17">SCHAEFFLER</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;3728.70</td>
+            <td>&#8377;3728.70</td>
+            <td>&#8377;4074.83</td>
+            <td>&#8377;3580.36</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">47%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">20%</td>
+            <td class="weak">Low</td>
+            <td>81</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-SCHAEFFLER-confluence-2026-12-17" onclick="toggleReason('SCHAEFFLER-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-SCHAEFFLER-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.3728.70) > 50-EMA (Rs.3707.38) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (22.11) > Signal (18.32) and RSI (53.5) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.3693.39) but not yet at the upper band (Rs.3834.14) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=SCHAEFFLER&amp;model=confluence&amp;date=2026-12-17">SCHAEFFLER chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ALKEM&amp;model=confluence&amp;date=2026-12-17">ALKEM</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;5219.50</td>
+            <td>&#8377;5219.50</td>
+            <td>&#8377;5586.48</td>
+            <td>&#8377;5062.22</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">46%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">10%</td>
+            <td class="weak">Low</td>
+            <td>89</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ALKEM-confluence-2026-12-17" onclick="toggleReason('ALKEM-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ALKEM-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.5219.50) > 50-EMA (Rs.5185.15) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (-0.26) > Signal (-11.21) and RSI (54.2) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.5149.25) but not yet at the upper band (Rs.5269.54) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=ALKEM&amp;model=confluence&amp;date=2026-12-17">ALKEM chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=BLS&amp;model=breakout_volume&amp;date=2026-12-17">BLS</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;280.50</td>
+            <td>&#8377;280.50</td>
+            <td>&#8377;313.11</td>
+            <td>&#8377;264.20</td>
+            <td>2.00</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">45%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">14%</td>
+            <td class="weak">Low</td>
+            <td>29</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-BLS-breakout_volume-2026-12-17" onclick="toggleReason('BLS-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-BLS-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.280.50) broke above the prior 20-day Donchian high (Rs.258.90) - fresh momentum.</li><li>Volume on the breakout is 9.2x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.230.45) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=BLS&amp;model=breakout_volume&amp;date=2026-12-17">BLS chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=CGPOWER&amp;model=confluence&amp;date=2026-12-17">CGPOWER</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;814.00</td>
+            <td>&#8377;814.00</td>
+            <td>&#8377;893.38</td>
+            <td>&#8377;779.98</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">45%</td>
             <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">17%</td>
             <td class="weak">Low</td>
-            <td>59</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-LICI-confluence-2026-12-16" onclick="toggleReason('LICI-confluence-2026-12-16')">Reason</button></td>
+            <td>101</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-CGPOWER-confluence-2026-12-17" onclick="toggleReason('CGPOWER-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-LICI-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-CGPOWER-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.414.40) > 50-EMA (Rs.404.68) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (3.35) > Signal (2.98) and RSI (58.8) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.408.38) but not yet at the upper band (Rs.416.14) - room to run.</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-5.64) > Signal (-6.41) and RSI (52.5) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.802.22) but not yet at the upper band (Rs.831.54) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (69.0L vs. 30.1L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=LICI&amp;model=confluence&amp;date=2026-12-16">LICI chart</a>
+                or click the <a href="stock.html?symbol=CGPOWER&amp;model=confluence&amp;date=2026-12-17">CGPOWER chart</a>
                 for context.
               </div>
             </td>
@@ -393,27 +953,279 @@ footer { color:var(--muted); font-size:12px; margin-top:24px; line-height:1.6 }
         
 
           <tr>
-            <td><strong><a href="stock.html?symbol=SWIGGY&amp;model=confluence&amp;date=2026-12-16">SWIGGY</a></strong></td>
+            <td><strong><a href="stock.html?symbol=KPITTECH&amp;model=confluence&amp;date=2026-12-17">KPITTECH</a></strong></td>
             <td>confluence</td>
-            <td title="Today's close as of 2026-12-16">&#8377;215.40</td>
-            <td>&#8377;215.40</td>
-            <td>&#8377;255.94</td>
-            <td>&#8377;198.03</td>
+            <td title="Today's close as of 2026-12-17">&#8377;554.00</td>
+            <td>&#8377;554.00</td>
+            <td>&#8377;628.25</td>
+            <td>&#8377;522.18</td>
             <td>2.33</td>
-            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">29%</td>
-            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">0%</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">44%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">16%</td>
             <td class="weak">Low</td>
-            <td>24</td>
-            <td>2026-12-16</td>
-            <td><button class="reason-toggle" id="btn-SWIGGY-confluence-2026-12-16" onclick="toggleReason('SWIGGY-confluence-2026-12-16')">Reason</button></td>
+            <td>91</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-KPITTECH-confluence-2026-12-17" onclick="toggleReason('KPITTECH-confluence-2026-12-17')">Reason</button></td>
           </tr>
-          <tr class="reason-row" id="reason-SWIGGY-confluence-2026-12-16">
+          <tr class="reason-row" id="reason-KPITTECH-confluence-2026-12-17">
             <td colspan="13">
-              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-16:</strong>
-              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.215.40) > 50-EMA (Rs.203.82) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (3.31) > Signal (-2.04) and RSI (61.6) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.188.08) but not yet at the upper band (Rs.216.36) - room to run.</li></ul>
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>4 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.554.00) > 50-EMA (Rs.540.44) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (6.05) > Signal (4.87) and RSI (54.4) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.536.61) but not yet at the upper band (Rs.580.59) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (38.1L vs. 23.8L).</li></ul>
               <div class="muted" style="margin-top:8px">
                 See the <a href="models.html#confluence">full confluence model description</a>
-                or click the <a href="stock.html?symbol=SWIGGY&amp;model=confluence&amp;date=2026-12-16">SWIGGY chart</a>
+                or click the <a href="stock.html?symbol=KPITTECH&amp;model=confluence&amp;date=2026-12-17">KPITTECH chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=HDFCLIFE&amp;model=confluence&amp;date=2026-12-17">HDFCLIFE</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;604.00</td>
+            <td>&#8377;604.00</td>
+            <td>&#8377;656.93</td>
+            <td>&#8377;581.32</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">42%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">15%</td>
+            <td class="weak">Low</td>
+            <td>78</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-HDFCLIFE-confluence-2026-12-17" onclick="toggleReason('HDFCLIFE-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-HDFCLIFE-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.604.00) > 50-EMA (Rs.573.02) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (10.18) > Signal (9.15) and RSI (59.4) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.589.95) but not yet at the upper band (Rs.613.62) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=HDFCLIFE&amp;model=confluence&amp;date=2026-12-17">HDFCLIFE chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=SUMICHEM&amp;model=confluence&amp;date=2026-12-17">SUMICHEM</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;362.15</td>
+            <td>&#8377;362.15</td>
+            <td>&#8377;407.29</td>
+            <td>&#8377;342.80</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">40%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">5%</td>
+            <td class="weak">Low</td>
+            <td>74</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-SUMICHEM-confluence-2026-12-17" onclick="toggleReason('SUMICHEM-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-SUMICHEM-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-0.99) > Signal (-3.22) and RSI (57.1) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.345.51) but not yet at the upper band (Rs.364.89) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (8.4L vs. 3.2L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=SUMICHEM&amp;model=confluence&amp;date=2026-12-17">SUMICHEM chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=CROMPTON&amp;model=confluence&amp;date=2026-12-17">CROMPTON</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;210.00</td>
+            <td>&#8377;210.00</td>
+            <td>&#8377;238.28</td>
+            <td>&#8377;197.88</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">40%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">8%</td>
+            <td class="weak">Low</td>
+            <td>80</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-CROMPTON-confluence-2026-12-17" onclick="toggleReason('CROMPTON-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-CROMPTON-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-1.31) > Signal (-2.19) and RSI (53.3) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.207.14) but not yet at the upper band (Rs.227.70) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (238.3L vs. 87.6L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=CROMPTON&amp;model=confluence&amp;date=2026-12-17">CROMPTON chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=CESC&amp;model=breakout_volume&amp;date=2026-12-17">CESC</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;131.95</td>
+            <td>&#8377;131.95</td>
+            <td>&#8377;142.59</td>
+            <td>&#8377;126.63</td>
+            <td>2.00</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">40%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">7%</td>
+            <td class="weak">Low</td>
+            <td>15</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-CESC-breakout_volume-2026-12-17" onclick="toggleReason('CESC-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-CESC-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.131.95) broke above the prior 20-day Donchian high (Rs.130.50) - fresh momentum.</li><li>Volume on the breakout is 1.8x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.130.08) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=CESC&amp;model=breakout_volume&amp;date=2026-12-17">CESC chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=CHOLAHLDNG&amp;model=confluence&amp;date=2026-12-17">CHOLAHLDNG</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1420.10</td>
+            <td>&#8377;1420.10</td>
+            <td>&#8377;1575.86</td>
+            <td>&#8377;1353.35</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">38%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">10%</td>
+            <td class="weak">Low</td>
+            <td>105</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-CHOLAHLDNG-confluence-2026-12-17" onclick="toggleReason('CHOLAHLDNG-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-CHOLAHLDNG-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.1420.10) > 50-EMA (Rs.1411.86) and 50-EMA is rising.</li><li>Momentum vote OK: MACD (5.65) > Signal (3.23) and RSI (52.9) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.1397.77) but not yet at the upper band (Rs.1446.58) - room to run.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=CHOLAHLDNG&amp;model=confluence&amp;date=2026-12-17">CHOLAHLDNG chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=AJANTPHARM&amp;model=confluence&amp;date=2026-12-17">AJANTPHARM</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;3329.70</td>
+            <td>&#8377;3329.70</td>
+            <td>&#8377;3626.68</td>
+            <td>&#8377;3202.42</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">38%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">9%</td>
+            <td class="weak">Low</td>
+            <td>103</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-AJANTPHARM-confluence-2026-12-17" onclick="toggleReason('AJANTPHARM-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-AJANTPHARM-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Momentum vote OK: MACD (-11.06) > Signal (-14.43) and RSI (50.2) > 50.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.3322.21) but not yet at the upper band (Rs.3394.18) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (1.1L vs. 0.9L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=AJANTPHARM&amp;model=confluence&amp;date=2026-12-17">AJANTPHARM chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ZYDUSLIFE&amp;model=breakout_volume&amp;date=2026-12-17">ZYDUSLIFE</a></strong></td>
+            <td>breakout_volume</td>
+            <td title="Today's close as of 2026-12-17">&#8377;1333.50</td>
+            <td>&#8377;1333.50</td>
+            <td>&#8377;1440.41</td>
+            <td>&#8377;1280.04</td>
+            <td>2.00</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">37%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">10%</td>
+            <td class="weak">Low</td>
+            <td>19</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ZYDUSLIFE-breakout_volume-2026-12-17" onclick="toggleReason('ZYDUSLIFE-breakout_volume-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ZYDUSLIFE-breakout_volume-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; breakout_volume signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Close (Rs.1333.50) broke above the prior 20-day Donchian high (Rs.1274.30) - fresh momentum.</li><li>Volume on the breakout is 3.9x the 20-day average - real participation, not a low-liquidity fakeout.</li><li>Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.</li><li>Price is above the 50-EMA (Rs.1200.78) - the breakout aligns with the larger trend.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#breakout_volume">full breakout_volume model description</a>
+                or click the <a href="stock.html?symbol=ZYDUSLIFE&amp;model=breakout_volume&amp;date=2026-12-17">ZYDUSLIFE chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=ITC&amp;model=confluence&amp;date=2026-12-17">ITC</a></strong></td>
+            <td>confluence</td>
+            <td title="Today's close as of 2026-12-17">&#8377;304.40</td>
+            <td>&#8377;304.40</td>
+            <td>&#8377;326.53</td>
+            <td>&#8377;294.92</td>
+            <td>2.33</td>
+            <td class="weak" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">35%</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">19%</td>
+            <td class="weak">Low</td>
+            <td>91</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-ITC-confluence-2026-12-17" onclick="toggleReason('ITC-confluence-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-ITC-confluence-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; confluence signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>3 of 4 votes agree (threshold: 3) - high-confidence confluence:</li><li>Trend vote OK: price (Rs.304.40) > 50-EMA (Rs.289.30) and 50-EMA is rising.</li><li>Volatility vote OK: price is above Bollinger midline (Rs.303.09) but not yet at the upper band (Rs.310.25) - room to run.</li><li>Volume vote OK: today's volume is at or above 1.2x the 20-day average (222.9L vs. 171.0L).</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#confluence">full confluence model description</a>
+                or click the <a href="stock.html?symbol=ITC&amp;model=confluence&amp;date=2026-12-17">ITC chart</a>
+                for context.
+              </div>
+            </td>
+          </tr>
+        
+
+          <tr>
+            <td><strong><a href="stock.html?symbol=TRENT&amp;model=trend_momentum&amp;date=2026-12-17">TRENT</a></strong></td>
+            <td>trend_momentum</td>
+            <td title="Today's close as of 2026-12-17">&#8377;3221.00</td>
+            <td>&#8377;3221.00</td>
+            <td>&#8377;3482.12</td>
+            <td>&#8377;3090.44</td>
+            <td>2.00</td>
+            <td class="" title="Fraction of historical signals that exited profitably (target hit OR positive timeout). Random baseline ~50%.">n/a</td>
+            <td title="Fraction of historical signals that touched the full target before stop. Random baseline ~33% for 2:1 R:R.">n/a</td>
+            <td class="muted">Unknown</td>
+            <td>6</td>
+            <td>2026-12-17</td>
+            <td><button class="reason-toggle" id="btn-TRENT-trend_momentum-2026-12-17" onclick="toggleReason('TRENT-trend_momentum-2026-12-17')">Reason</button></td>
+          </tr>
+          <tr class="reason-row" id="reason-TRENT-trend_momentum-2026-12-17">
+            <td colspan="13">
+              <strong>Why this stock was picked &mdash; trend_momentum signal on 2026-12-17:</strong>
+              <ul class='reason-list'><li>Price (Rs.3221.00) is above its 50-day EMA (Rs.3131.91) - structural uptrend intact.</li><li>50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.</li><li>RSI(14) is at 51.0, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.</li><li>MACD histogram has turned up for two bars - momentum is rotating from down to up.</li><li>Today's volume (10.6L) is at or above the 20-day average (9.3L) - participation confirms the signal.</li></ul>
+              <div class="muted" style="margin-top:8px">
+                See the <a href="models.html#trend_momentum">full trend_momentum model description</a>
+                or click the <a href="stock.html?symbol=TRENT&amp;model=trend_momentum&amp;date=2026-12-17">TRENT chart</a>
                 for context.
               </div>
             </td>
