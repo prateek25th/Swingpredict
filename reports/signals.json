@@ -1,7 +1,7 @@
 {
-  "generated_at_ist": "2026-12-18 21:58 IST",
+  "generated_at_ist": "2026-12-22 01:25 IST",
   "n_universe": 500,
-  "n_signals": 64,
+  "n_signals": 55,
   "signals": [
     {
       "model": "trend_momentum",
@@ -49,7 +49,7 @@
         "Trend vote OK: price (Rs.206.25) > 50-EMA (Rs.174.54) and 50-EMA is rising.",
         "Momentum vote OK: MACD (8.28) > Signal (7.77) and RSI (70.6) > 50.",
         "Volatility vote OK: price is above Bollinger midline (Rs.185.84) but not yet at the upper band (Rs.207.76) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (311.7L vs. 130.9L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (311.9L vs. 130.9L)."
       ],
       "notes": "",
       "hit_rate": 0.0,
@@ -77,7 +77,7 @@
       "reward_risk": 2.0,
       "reasons": [
         "Close (Rs.2200.10) broke above the prior 20-day Donchian high (Rs.2175.00) - fresh momentum.",
-        "Volume on the breakout is 1.8x the 20-day average - real participation, not a low-liquidity fakeout.",
+        "Volume on the breakout is 1.7x the 20-day average - real participation, not a low-liquidity fakeout.",
         "Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.",
         "Price is above the 50-EMA (Rs.1849.68) - the breakout aligns with the larger trend."
       ],
@@ -107,7 +107,7 @@
       "reward_risk": 2.0,
       "reasons": [
         "Close (Rs.5392.50) broke above the prior 20-day Donchian high (Rs.5308.50) - fresh momentum.",
-        "Volume on the breakout is 2.8x the 20-day average - real participation, not a low-liquidity fakeout.",
+        "Volume on the breakout is 2.6x the 20-day average - real participation, not a low-liquidity fakeout.",
         "Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.",
         "Price is above the 50-EMA (Rs.5193.28) - the breakout aligns with the larger trend."
       ],
@@ -139,7 +139,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.2540.00) > 50-EMA (Rs.2351.16) and 50-EMA is rising.",
         "Momentum vote OK: MACD (40.01) > Signal (38.37) and RSI (76.7) > 50.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (8.2L vs. 3.1L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (8.0L vs. 3.1L)."
       ],
       "notes": "",
       "hit_rate": 0.204,
@@ -248,36 +248,6 @@
     },
     {
       "model": "confluence",
-      "symbol": "TECHM",
-      "signal_date": "2026-12-18",
-      "trigger": 960.8,
-      "target": 1073.33,
-      "stop": 912.57,
-      "atr": 32.15,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Momentum vote OK: MACD (-13.74) > Signal (-26.30) and RSI (50.1) > 50.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.930.99) but not yet at the upper band (Rs.987.17) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (73.7L vs. 58.6L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.151,
-      "profit_rate": 0.57,
-      "historical_n": 93,
-      "avg_days_to_target": 6.29,
-      "avg_r_multiple": 0.383,
-      "cmp": 960.8,
-      "cmp_as_of": "2026-12-18",
-      "category": "large_cap",
-      "category_label": "Large Cap",
-      "confidence": "Medium",
-      "confidence_class": "ok",
-      "signal_id": "TECHM-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
       "symbol": "ACE",
       "signal_date": "2026-12-18",
       "trigger": 1380.9,
@@ -338,36 +308,6 @@
     },
     {
       "model": "confluence",
-      "symbol": "M&M",
-      "signal_date": "2026-12-18",
-      "trigger": 3462.0,
-      "target": 3746.02,
-      "stop": 3340.28,
-      "atr": 81.15,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Trend vote OK: price (Rs.3462.00) > 50-EMA (Rs.3297.78) and 50-EMA is rising.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.3456.13) but not yet at the upper band (Rs.3567.61) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (28.4L vs. 21.5L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.187,
-      "profit_rate": 0.542,
-      "historical_n": 107,
-      "avg_days_to_target": 6.1,
-      "avg_r_multiple": 0.297,
-      "cmp": 3462.0,
-      "cmp_as_of": "2026-12-18",
-      "category": "large_cap",
-      "category_label": "Large Cap",
-      "confidence": "Medium",
-      "confidence_class": "ok",
-      "signal_id": "M&M-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
       "symbol": "HINDALCO",
       "signal_date": "2026-12-18",
       "trigger": 925.6,
@@ -380,7 +320,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Momentum vote OK: MACD (-0.18) > Signal (-1.05) and RSI (52.0) > 50.",
         "Volatility vote OK: price is above Bollinger midline (Rs.917.36) but not yet at the upper band (Rs.938.70) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (113.2L vs. 70.8L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (92.7L vs. 69.8L)."
       ],
       "notes": "",
       "hit_rate": 0.157,
@@ -441,7 +381,7 @@
         "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
         "RSI(14) is at 49.3, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
         "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (4.0L) is at or above the 20-day average (2.7L) - participation confirms the signal."
+        "Today's volume (2.8L) is at or above the 20-day average (2.6L) - participation confirms the signal."
       ],
       "notes": "",
       "hit_rate": 0.261,
@@ -471,7 +411,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.4140.50) > 50-EMA (Rs.3700.92) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.3969.97) but not yet at the upper band (Rs.4363.61) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (33.4L vs. 24.3L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (31.6L vs. 24.2L)."
       ],
       "notes": "",
       "hit_rate": 0.188,
@@ -486,36 +426,6 @@
       "confidence": "Medium",
       "confidence_class": "ok",
       "signal_id": "MCX-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
-      "symbol": "BIRET",
-      "signal_date": "2026-12-17",
-      "trigger": 318.61,
-      "target": 330.88,
-      "stop": 313.35,
-      "atr": 3.51,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Momentum vote OK: MACD (-0.27) > Signal (-0.40) and RSI (55.0) > 50.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.317.07) but not yet at the upper band (Rs.321.66) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (5.5L vs. 3.9L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.096,
-      "profit_rate": 0.519,
-      "historical_n": 104,
-      "avg_days_to_target": 7.3,
-      "avg_r_multiple": 0.12,
-      "cmp": 318.61,
-      "cmp_as_of": "2026-12-17",
-      "category": "small_cap",
-      "category_label": "Small Cap",
-      "confidence": "Medium",
-      "confidence_class": "ok",
-      "signal_id": "BIRET-confluence-2026-12-17"
     },
     {
       "model": "confluence",
@@ -651,7 +561,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.303.00) > 50-EMA (Rs.270.63) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.287.00) but not yet at the upper band (Rs.305.47) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (190.8L vs. 130.5L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (170.0L vs. 129.5L)."
       ],
       "notes": "",
       "hit_rate": 0.16,
@@ -681,7 +591,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.393.00) > 50-EMA (Rs.376.49) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.386.77) but not yet at the upper band (Rs.399.72) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (81.8L vs. 44.3L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (65.7L vs. 43.5L)."
       ],
       "notes": "",
       "hit_rate": 0.148,
@@ -743,7 +653,7 @@
         "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
         "RSI(14) is at 54.6, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
         "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (21.2L) is at or above the 20-day average (16.7L) - participation confirms the signal."
+        "Today's volume (18.6L) is at or above the 20-day average (16.6L) - participation confirms the signal."
       ],
       "notes": "",
       "hit_rate": 0.154,
@@ -761,36 +671,6 @@
     },
     {
       "model": "confluence",
-      "symbol": "LT",
-      "signal_date": "2026-12-18",
-      "trigger": 4324.8,
-      "target": 4579.26,
-      "stop": 4215.75,
-      "atr": 72.7,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Trend vote OK: price (Rs.4324.80) > 50-EMA (Rs.4068.84) and 50-EMA is rising.",
-        "Momentum vote OK: MACD (67.56) > Signal (58.93) and RSI (69.8) > 50.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (23.4L vs. 17.8L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.09,
-      "profit_rate": 0.46,
-      "historical_n": 100,
-      "avg_days_to_target": 7.33,
-      "avg_r_multiple": 0.125,
-      "cmp": 4324.8,
-      "cmp_as_of": "2026-12-18",
-      "category": "large_cap",
-      "category_label": "Large Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "LT-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
       "symbol": "KALYANKJIL",
       "signal_date": "2026-12-18",
       "trigger": 725.8,
@@ -803,7 +683,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.725.80) > 50-EMA (Rs.641.77) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.685.27) but not yet at the upper band (Rs.740.70) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (139.9L vs. 109.0L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (138.6L vs. 109.0L)."
       ],
       "notes": "",
       "hit_rate": 0.118,
@@ -984,7 +864,7 @@
         "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
         "RSI(14) is at 52.1, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
         "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (194.6L) is at or above the 20-day average (175.1L) - participation confirms the signal."
+        "Today's volume (185.0L) is at or above the 20-day average (174.6L) - participation confirms the signal."
       ],
       "notes": "",
       "hit_rate": 0.312,
@@ -1031,37 +911,6 @@
       "signal_id": "ELGIEQUIP-confluence-2026-12-18"
     },
     {
-      "model": "trend_momentum",
-      "symbol": "DRREDDY",
-      "signal_date": "2026-12-18",
-      "trigger": 1385.7,
-      "target": 1477.39,
-      "stop": 1339.86,
-      "atr": 30.56,
-      "expected_hold_days": 10,
-      "reward_risk": 2.0,
-      "reasons": [
-        "Price (Rs.1385.70) is above its 50-day EMA (Rs.1347.26) - structural uptrend intact.",
-        "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
-        "RSI(14) is at 51.5, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
-        "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (23.7L) is at or above the 20-day average (21.9L) - participation confirms the signal."
-      ],
-      "notes": "",
-      "hit_rate": 0.286,
-      "profit_rate": 0.429,
-      "historical_n": 14,
-      "avg_days_to_target": 8.0,
-      "avg_r_multiple": 0.211,
-      "cmp": 1385.7,
-      "cmp_as_of": "2026-12-18",
-      "category": "large_cap",
-      "category_label": "Large Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "DRREDDY-trend_momentum-2026-12-18"
-    },
-    {
       "model": "confluence",
       "symbol": "NESTLEIND",
       "signal_date": "2026-12-18",
@@ -1106,7 +955,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.472.70) > 50-EMA (Rs.447.61) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.464.73) but not yet at the upper band (Rs.476.48) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (70.3L vs. 31.2L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (48.2L vs. 30.1L)."
       ],
       "notes": "",
       "hit_rate": 0.122,
@@ -1214,36 +1063,6 @@
       "signal_id": "LENSKART-confluence-2026-12-18"
     },
     {
-      "model": "confluence",
-      "symbol": "AUROPHARMA",
-      "signal_date": "2026-12-18",
-      "trigger": 1929.4,
-      "target": 2084.58,
-      "stop": 1862.9,
-      "atr": 44.34,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Trend vote OK: price (Rs.1929.40) > 50-EMA (Rs.1797.94) and 50-EMA is rising.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.1868.91) but not yet at the upper band (Rs.1957.34) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (14.5L vs. 11.8L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.118,
-      "profit_rate": 0.412,
-      "historical_n": 85,
-      "avg_days_to_target": 6.8,
-      "avg_r_multiple": 0.02,
-      "cmp": 1929.4,
-      "cmp_as_of": "2026-12-18",
-      "category": "mid_cap",
-      "category_label": "Mid Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "AUROPHARMA-confluence-2026-12-18"
-    },
-    {
       "model": "trend_momentum",
       "symbol": "LEMONTREE",
       "signal_date": "2026-12-18",
@@ -1349,7 +1168,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.171.99) > 50-EMA (Rs.156.61) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.168.39) but not yet at the upper band (Rs.182.75) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (200.7L vs. 149.8L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (193.4L vs. 149.4L)."
       ],
       "notes": "",
       "hit_rate": 0.144,
@@ -1367,36 +1186,6 @@
     },
     {
       "model": "confluence",
-      "symbol": "INDIANB",
-      "signal_date": "2026-12-18",
-      "trigger": 927.35,
-      "target": 1009.91,
-      "stop": 891.97,
-      "atr": 23.59,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Trend vote OK: price (Rs.927.35) > 50-EMA (Rs.900.18) and 50-EMA is rising.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.924.56) but not yet at the upper band (Rs.955.38) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (21.2L vs. 16.7L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.124,
-      "profit_rate": 0.4,
-      "historical_n": 105,
-      "avg_days_to_target": 6.54,
-      "avg_r_multiple": 0.067,
-      "cmp": 927.35,
-      "cmp_as_of": "2026-12-18",
-      "category": "mid_cap",
-      "category_label": "Mid Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "INDIANB-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
       "symbol": "JUBLFOOD",
       "signal_date": "2026-12-18",
       "trigger": 429.4,
@@ -1409,7 +1198,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Momentum vote OK: MACD (-1.77) > Signal (-3.84) and RSI (54.1) > 50.",
         "Volatility vote OK: price is above Bollinger midline (Rs.420.10) but not yet at the upper band (Rs.435.81) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (34.2L vs. 17.2L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (30.3L vs. 17.1L)."
       ],
       "notes": "",
       "hit_rate": 0.071,
@@ -1439,7 +1228,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.1265.00) > 50-EMA (Rs.1178.01) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.1236.84) but not yet at the upper band (Rs.1299.78) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (34.9L vs. 9.5L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (21.3L vs. 8.8L)."
       ],
       "notes": "",
       "hit_rate": 0.161,
@@ -1469,7 +1258,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.2120.00) > 50-EMA (Rs.1948.00) and 50-EMA is rising.",
         "Momentum vote OK: MACD (51.64) > Signal (42.69) and RSI (65.7) > 50.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (8.2L vs. 2.6L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (7.2L vs. 2.5L)."
       ],
       "notes": "",
       "hit_rate": 0.03,
@@ -1497,7 +1286,7 @@
       "reward_risk": 2.0,
       "reasons": [
         "Close (Rs.435.00) broke above the prior 20-day Donchian high (Rs.432.55) - fresh momentum.",
-        "Volume on the breakout is 2.8x the 20-day average - real participation, not a low-liquidity fakeout.",
+        "Volume on the breakout is 2.6x the 20-day average - real participation, not a low-liquidity fakeout.",
         "Bollinger bandwidth was in the bottom 10% of the last 100 bars within the past 10 sessions - the stock was coiled before this expansion.",
         "Price is above the 50-EMA (Rs.381.45) - the breakout aligns with the larger trend."
       ],
@@ -1578,36 +1367,6 @@
     },
     {
       "model": "confluence",
-      "symbol": "MFSL",
-      "signal_date": "2026-12-18",
-      "trigger": 1415.3,
-      "target": 1568.43,
-      "stop": 1349.67,
-      "atr": 43.75,
-      "expected_hold_days": 10,
-      "reward_risk": 2.33,
-      "reasons": [
-        "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
-        "Trend vote OK: price (Rs.1415.30) > 50-EMA (Rs.1389.37) and 50-EMA is rising.",
-        "Volatility vote OK: price is above Bollinger midline (Rs.1412.62) but not yet at the upper band (Rs.1460.59) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (10.7L vs. 8.6L)."
-      ],
-      "notes": "",
-      "hit_rate": 0.127,
-      "profit_rate": 0.367,
-      "historical_n": 79,
-      "avg_days_to_target": 6.7,
-      "avg_r_multiple": -0.069,
-      "cmp": 1415.3,
-      "cmp_as_of": "2026-12-18",
-      "category": "mid_cap",
-      "category_label": "Mid Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "MFSL-confluence-2026-12-18"
-    },
-    {
-      "model": "confluence",
       "symbol": "SAMMAANCAP",
       "signal_date": "2026-12-18",
       "trigger": 127.03,
@@ -1650,7 +1409,7 @@
         "3 of 4 votes agree (threshold: 3) - high-confidence confluence:",
         "Trend vote OK: price (Rs.246.12) > 50-EMA (Rs.218.98) and 50-EMA is rising.",
         "Volatility vote OK: price is above Bollinger midline (Rs.230.72) but not yet at the upper band (Rs.247.02) - room to run.",
-        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (672.8L vs. 329.0L)."
+        "Volume vote OK: today's volume is at or above 1.2x the 20-day average (672.9L vs. 329.0L)."
       ],
       "notes": "",
       "hit_rate": 0.13,
@@ -1801,7 +1560,7 @@
         "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
         "RSI(14) is at 49.6, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
         "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (19.9L) is at or above the 20-day average (15.5L) - participation confirms the signal."
+        "Today's volume (18.1L) is at or above the 20-day average (15.4L) - participation confirms the signal."
       ],
       "notes": "",
       "hit_rate": 0.15,
@@ -1816,37 +1575,6 @@
       "confidence": "Low",
       "confidence_class": "weak",
       "signal_id": "CHOLAFIN-trend_momentum-2026-12-18"
-    },
-    {
-      "model": "trend_momentum",
-      "symbol": "JSWSTEEL",
-      "signal_date": "2026-12-18",
-      "trigger": 1325.4,
-      "target": 1405.7,
-      "stop": 1285.25,
-      "atr": 26.77,
-      "expected_hold_days": 10,
-      "reward_risk": 2.0,
-      "reasons": [
-        "Price (Rs.1325.40) is above its 50-day EMA (Rs.1304.33) - structural uptrend intact.",
-        "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
-        "RSI(14) is at 53.0, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
-        "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (20.5L) is at or above the 20-day average (20.1L) - participation confirms the signal."
-      ],
-      "notes": "",
-      "hit_rate": 0.0,
-      "profit_rate": 0.2,
-      "historical_n": 15,
-      "avg_days_to_target": null,
-      "avg_r_multiple": -0.551,
-      "cmp": 1325.4,
-      "cmp_as_of": "2026-12-18",
-      "category": "large_cap",
-      "category_label": "Large Cap",
-      "confidence": "Low",
-      "confidence_class": "weak",
-      "signal_id": "JSWSTEEL-trend_momentum-2026-12-18"
     },
     {
       "model": "trend_momentum",
@@ -1894,7 +1622,7 @@
         "50-EMA is sloping up vs. 5 days ago - trend is healthy, not just a bounce.",
         "RSI(14) is at 48.9, inside the 40-55 pullback zone - momentum has cooled enough to offer a low-risk entry.",
         "MACD histogram has turned up for two bars - momentum is rotating from down to up.",
-        "Today's volume (204.1L) is at or above the 20-day average (19.1L) - participation confirms the signal."
+        "Today's volume (111.2L) is at or above the 20-day average (14.5L) - participation confirms the signal."
       ],
       "notes": "",
       "hit_rate": null,
