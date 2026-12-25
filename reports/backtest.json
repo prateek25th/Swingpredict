@@ -60,66 +60,6 @@
     ]
   },
   {
-    "symbol": "GRASIM",
-    "model": "confluence",
-    "n_signals": 106,
-    "n_target_hit": 12,
-    "n_stop_hit": 50,
-    "n_timeout": 44,
-    "n_profitable": 47,
-    "hit_rate": 0.113,
-    "profit_rate": 0.443,
-    "avg_days_to_target": 6.92,
-    "avg_r_multiple": 0.016,
-    "last_signals_outcomes": [
-      {
-        "signal_date": "2026-11-16",
-        "trigger": 3084.4,
-        "target": 3336.85,
-        "stop": 2976.21,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": 0.64
-      },
-      {
-        "signal_date": "2026-11-19",
-        "trigger": 3111.1,
-        "target": 3354.32,
-        "stop": 3006.86,
-        "outcome": "timeout",
-        "days": 10,
-        "r_multiple": -0.82
-      },
-      {
-        "signal_date": "2026-11-25",
-        "trigger": 3162.0,
-        "target": 3406.0,
-        "stop": 3057.43,
-        "outcome": "stop",
-        "days": 6,
-        "r_multiple": -1.0
-      },
-      {
-        "signal_date": "2026-12-11",
-        "trigger": 3156.3,
-        "target": 3416.27,
-        "stop": 3044.88,
-        "outcome": "stop",
-        "days": 7,
-        "r_multiple": -1.0
-      },
-      {
-        "signal_date": "2026-12-24",
-        "trigger": 3123.4,
-        "target": 3367.22,
-        "stop": 3018.9,
-        "outcome": "timeout",
-        "days": 0,
-        "r_multiple": 0.0
-      }
-    ]
-  },
-  {
     "symbol": "COROMANDEL",
     "model": "confluence",
     "n_signals": 101,
@@ -233,6 +173,66 @@
         "trigger": 2960.0,
         "target": 3152.72,
         "stop": 2877.4,
+        "outcome": "timeout",
+        "days": 0,
+        "r_multiple": 0.0
+      }
+    ]
+  },
+  {
+    "symbol": "BIRET",
+    "model": "confluence",
+    "n_signals": 105,
+    "n_target_hit": 10,
+    "n_stop_hit": 30,
+    "n_timeout": 65,
+    "n_profitable": 54,
+    "hit_rate": 0.095,
+    "profit_rate": 0.514,
+    "avg_days_to_target": 7.3,
+    "avg_r_multiple": 0.117,
+    "last_signals_outcomes": [
+      {
+        "signal_date": "2026-09-03",
+        "trigger": 342.37,
+        "target": 355.64,
+        "stop": 336.68,
+        "outcome": "stop",
+        "days": 5,
+        "r_multiple": -1.0
+      },
+      {
+        "signal_date": "2026-11-12",
+        "trigger": 319.76,
+        "target": 338.52,
+        "stop": 311.72,
+        "outcome": "timeout",
+        "days": 10,
+        "r_multiple": -0.11
+      },
+      {
+        "signal_date": "2026-11-27",
+        "trigger": 318.9,
+        "target": 333.75,
+        "stop": 312.53,
+        "outcome": "stop",
+        "days": 4,
+        "r_multiple": -1.0
+      },
+      {
+        "signal_date": "2026-12-17",
+        "trigger": 318.61,
+        "target": 330.88,
+        "stop": 313.35,
+        "outcome": "timeout",
+        "days": 5,
+        "r_multiple": -0.21
+      },
+      {
+        "signal_date": "2026-12-24",
+        "trigger": 317.48,
+        "target": 329.05,
+        "stop": 312.52,
         "outcome": "timeout",
         "days": 0,
         "r_multiple": 0.0
